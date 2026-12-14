@@ -1,0 +1,9 @@
+browser_profiles/
+logs/
+screenshots/
+data/
+.venv/
+__pycache__/
+dist/
+build/
+*.spec
